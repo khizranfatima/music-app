@@ -1,7 +1,7 @@
 # Oh Sheet!
 > Turn a photo of any sheet music into an editable digital score (MusicXML)
 
-**Oh Sheet!** is a CS 343 course project by [Vansh Chugh](https://github.com/ChughVansh), [Khizran Fatima](https://github.com/kfatima317), and [Anh Phan](https://github.com/salad905).
+**Oh Sheet!** is a CS 343 course project by [Vansh Chugh](https://github.com/ChughVansh), [Khizran Fatima](https://github.com/khizranfatima), and [Anh Phan](https://github.com/salad905).
 
 Oh Sheet! is a browser-based optical music recognition (OMR) tool for printed classical scores and handwritten jazz lead sheets, with no installation or payment required. Upload a photo or scan (PNG, JPG, or multi-page PDF), choose *classical* or *jazz*, and get back an editable, playable `.musicxml` file that opens directly in MuseScore.
 
